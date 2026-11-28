@@ -1,0 +1,16 @@
+name = "around-the-table-publisher"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+REQUIRE_HUMAN_APPROVAL = "true"
+ALLOWED_ORIGIN = "https://aroundthetable.pages.dev"
+
+# Hourly cron check for due scheduled recipes
+[triggers]
+crons = ["0 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "around-the-table-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

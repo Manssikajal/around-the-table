@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://aroundthetable.pages.dev/</loc><priority>1.0</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/countries</loc><priority>0.8</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/vegetarian</loc><priority>0.8</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/desserts</loc><priority>0.8</priority></url>
+
+  <!-- Individual Starter Recipes -->
+  <url><loc>https://aroundthetable.pages.dev/recipes/indian-butter-chicken</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/indian-vegetable-biryani</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/italian-creamy-mushroom-pasta</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/italian-margherita-pizza</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/japanese-miso-ramen</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/japanese-vegetable-sushi</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/korean-bibimbap</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/korean-vegetable-pancakes</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/mexican-cauliflower-black-bean-tacos</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/thai-green-curry</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/french-provencal-ratatouille</loc><priority>0.9</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipes/american-buttermilk-pancakes</loc><priority>0.9</priority></url>
+
+  <!-- Cuisine Categories -->
+  <url><loc>https://aroundthetable.pages.dev/cuisines/indian</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/italian</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/japanese</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/korean</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/mexican</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/thai</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/french</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/american</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/chinese</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/turkish</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/greek</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/spanish</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/lebanese</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/vietnamese</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/indonesian</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/ethiopian</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/british</loc><priority>0.7</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cuisines/moroccan</loc><priority>0.7</priority></url>
+
+  <!-- Editorial & Legal Pages -->
+  <url><loc>https://aroundthetable.pages.dev/about</loc><priority>0.6</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/contact</loc><priority>0.5</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/editorial-policy</loc><priority>0.5</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/recipe-submission-policy</loc><priority>0.5</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/privacy-policy</loc><priority>0.4</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/terms</loc><priority>0.4</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/disclaimer</loc><priority>0.4</priority></url>
+  <url><loc>https://aroundthetable.pages.dev/cookie-policy</loc><priority>0.4</priority></url>
+</urlset>
